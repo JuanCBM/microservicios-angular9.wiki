@@ -1,1 +1,8 @@
-Welcome to the microservicios-angular9 wiki!
+# Microservicios
+### Herramientas
+* Java 1.13
+* Spring Tools Suite 4
+* Lombok
+* Postman
+* MariaDB y PostgreSQL
+* Mongo DB
